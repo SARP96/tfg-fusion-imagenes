@@ -34,7 +34,8 @@ mkdir -p "$CLASSES"
   -cp "$IJ_JAR" -d "$CLASSES" \
   "$ROOT/src/main/java/py/fpuna/fusion/plugin/SMPSO_TopHat_Fusion.java" \
   "$ROOT/src/main/java/py/fpuna/fusion/plugin/ParetoMetrics.java" \
-  "$ROOT/src/main/java/py/fpuna/fusion/plugin/BatchRunner.java"
+  "$ROOT/src/main/java/py/fpuna/fusion/plugin/BatchRunner.java" \
+  "$ROOT/src/main/java/py/fpuna/fusion/plugin/ReconstructionRunner.java"
 cp "$ROOT/src/main/resources/plugins.config" "$CLASSES/plugins.config"
 "$JAVA_HOME_FIJI/bin/jar" cf "$JAR_FILE" -C "$CLASSES" .
 

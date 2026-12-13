@@ -34,3 +34,7 @@ results/tmp/
 .env
 .env.*
 local.properties
+
+# Salidas regenerables del análisis (analysis/analizar_indicadores.py)
+analysis/salida/
+.venv-analisis/
